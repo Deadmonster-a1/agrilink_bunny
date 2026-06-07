@@ -1,0 +1,6 @@
+{
+  "name": "Agri Live Marketing Platform",
+  "description": "An AI-powered GIS Agriculture Intelligence & Marketplace web application.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
